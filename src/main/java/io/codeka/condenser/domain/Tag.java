@@ -6,6 +6,7 @@ package io.codeka.condenser.domain;
  * Each tag carries an emoji and a human-friendly display name.
  */
 public enum Tag {
+    AT_PROTO("\uD83E\uDD8B", "AT Proto"),
     BASICS("👨‍🏫", "Basics"),
     BUILDPACKS("📦", "Buildpacks"),
     CLEVERCLOUD("🧠☁️", "Clever Cloud"),
@@ -27,8 +28,10 @@ public enum Tag {
     OBSERVABILITY("👀", "Observability"),
     OPENTOFU("🍢", "OpenTofu"),
     SECURITY("🔒", "Security"),
+    SCALEWAY("☁\uFE0F\uD83C\uDDEB\uD83C\uDDF7", "Scaleway"),
     SHELL("🖥️", "Shell"),
     SONARQUBE("🔍", "SonarQube"),
+    SOUVEREIGNTY("\uD83C\uDDEA\uD83C\uDDFA", "Souveraineté"),
     SPRING_BOOT("🌱", "Spring Boot"),
     TERRAFORM("🏗️☁️", "Terraform"),
     TOMCAT("🐱", "Tomcat"),
